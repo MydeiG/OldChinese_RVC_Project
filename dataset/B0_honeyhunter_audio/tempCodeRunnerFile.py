@@ -1,0 +1,1 @@
+current_dir = Path(__file__).resolve().parent
